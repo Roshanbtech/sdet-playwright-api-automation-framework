@@ -1,7 +1,3 @@
-
----
-
-````md
 <h1 align="center">
   <img src="https://playwright.dev/img/playwright-logo.svg" width="40" valign="middle" />
   Playwright API Automation Framework
